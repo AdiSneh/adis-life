@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adi's Life</title>
+    <link rel="stylesheet" href="./assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+        <div class="brand">
+          <div class="brand-text">
+            <h1>Adi's Life</h1>
+            <p>Words, wanderings, and what&apos;s next.</p>
+          </div>
+        </div>
+        <nav class="site-nav" role="tablist" aria-label="Adi's Life sections">
+          <button
+            class="nav-tab is-active"
+            data-tab="weekly-word"
+            role="tab"
+            aria-selected="true"
+          >
+            Weekly corner
+          </button>
+          <button
+            class="nav-tab"
+            data-tab="recent-adventures"
+            role="tab"
+            aria-selected="false"
+          >
+            What I&apos;ve been up to
+          </button>
+        </nav>
+      </header>
+    <div class="page">
+      <main class="content">
+        <!-- 1. Weekly Corner -->
+        <section
+          id="weekly-word"
+          class="section section-grid tab-panel is-active"
+          role="tabpanel"
+          aria-labelledby="weekly-word-tab"
+          data-tab-panel="weekly-word"
+        >
+          <header class="section-header">
+            <h2>Weekly Wordsmith &amp; Wisdom</h2>
+            <p>This section changes every week! Make sure to stay updated :D</p>
+          </header>
+
+          <div class="cards-grid">
+            <article class="card highlight-card">
+              <h3>Word of the week</h3>
+              <p class="word-main">
+                <span class="word-text">Backpack</span>
+                <span class="word-phonetic">/ˈbækˌpæk/</span>
+              </p>
+              <p class="word-definition">
+                A piece of equipment designed to be used while being carried on the back.
+              </p>
+
+              <dl class="translations">
+                <div class="translation-row">
+                  <dt>Spanish</dt>
+                  <dd>Mochila</dd>
+                </div>
+                <div class="translation-row">
+                  <dt>French</dt>
+                  <dd>Sac à dos</dd>
+                </div>
+                <div class="translation-row">
+                  <dt>Hebrew</dt>
+                  <dd>מוצ'ילה</dd>
+                </div>
+              </dl>
+
+              <p class="word-note">
+                I just bought my big travel backpack! I made what turned out to be a pretty controversial decision and got a 40L carry-on backpack. Decided to be minimalistic; we'll see how I fare :D
+              </p>
+            </article>
+
+            <article class="card secondary-card" style="display: none;">
+              <h3>Tip of the week</h3>
+              <p class="tip-text">
+                TODO
+              </p>
+              <ul class="tip-list">
+                <li>TODO</li>
+                <li>TODO</li>
+              </ul>
+            </article>
+
+            <article class="card secondary-card">
+              <h3>Weekly challenge</h3>
+              <p class="tip-text">
+                Send me your best packing advice! Top tip will be featured next week (⚆₋⚆)
+              </p>
+              <p class="mini-challenge-footnote">
+                I'm packing two bags this week: one for ski and one for South America!
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <!-- 2. What have I been up to -->
+        <section
+          id="recent-adventures"
+          class="section tab-panel"
+          role="tabpanel"
+          aria-labelledby="recent-adventures-tab"
+          data-tab-panel="recent-adventures"
+        >
+          <header class="section-header">
+            <h2>What I&apos;ve Been Up To</h2>
+            <p>
+              A quick peek into the latest shenanigans, projects, and places.
+            </p>
+          </header>
+
+          <div class="up-to-wrapper">
+            <article class="card story-card">
+              <h3>Current chapter</h3>
+              <p>
+                Until my flight, the focus is threefold:
+                <ol>
+                  <li>Packing my bags</li>
+                  <li>Seeing friends and family before my trip</li>
+                  <li>Moving out of my apartment</li>
+                </ol>
+              </p>
+              <p>
+                Hopefully I'll have some more interesting content here soon, but for now, enjoy a picture of my 40L pack with everything I want to bring to South America.
+              </p>
+            </article>
+
+            <div class="media-layout">
+              <div class="photo-grid">
+                <figure class="photo-item">
+                  <img
+                    src="/resources/180226-packed_bag.JPG"
+                    alt="My bag for South America"
+                    loading="lazy"
+                  />
+                  <figcaption>My bag for South America</figcaption>
+                </figure>
+              </div>
+
+              <div class="polarsteps-card card" style="display: none;">
+                <h3>Travel breadcrumbs</h3>
+                <p>
+                  TODO
+                </p>
+                <div class="iframe-shell">
+                  <iframe
+                    title="Polarsteps"
+                    src="https://www.polarsteps.com"
+                    loading="lazy"
+                  ></iframe>
+                </div>
+                <p class="polarsteps-note">
+                  TODO
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>
+          Built for the lols. Last updated
+          <span class="footer-dot"></span>
+          <span class="footer-date" id="footer-date"></span>
+        </p>
+      </footer>
+    </div>
+
+    <script src="./assets/script.js" type="module"></script>
+  </body>
+</html>
+
